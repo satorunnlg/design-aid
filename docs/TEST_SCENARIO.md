@@ -12,7 +12,7 @@
 
 ```bash
 # プロジェクトルートで実行
-cd c:/Users/kisar/github/design-aid
+cd <design-aid をクローンしたフォルダ>
 
 # ビルド
 dotnet build
